@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "policy": {
+    "schema": 1,
+    "repository": "YOUR-OWNER/YOUR-REPO",
+    "repository_id": 123456789,
+    "sibling_repository": "YOUR-OWNER/YOUR-PRIVATE-SIBLING",
+    "backend": {
+      "name": "openshell",
+      "version": "0.1.11",
+      "driver": "vm"
+    },
+    "image": "registry.example.invalid/reviewed-python-image@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "binaries": [
+      "/usr/local/bin/python3.12"
+    ],
+    "inference": {
+      "gateway_host": "inference.example.test",
+      "gateway_port": 8443,
+      "allowed_ips": [
+        "192.168.77.2"
+      ],
+      "protocol": "responses",
+      "route": "/selected/v1/responses"
+    },
+    "github_permissions": {
+      "contents": "read",
+      "metadata": "read"
+    }
+  },
+  "sandbox": "repo-a-pilot",
+  "openshell": "/ABSOLUTE/TRUSTED/PATH/openshell",
+  "openshell_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "runtime_home": "/ABSOLUTE/PRIVATE/PILOT-HOME",
+  "issuer": {
+    "app_id": 123456,
+    "key_path": "/ABSOLUTE/PRIVATE/KEY-DIRECTORY/issuer.pem"
+  }
+}

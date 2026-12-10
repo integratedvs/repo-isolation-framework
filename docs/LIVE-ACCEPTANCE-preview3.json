@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "version": "0.3.0-preview.3",
+  "result": "PASS_WITH_FINDINGS",
+  "requested_command_workflow": "PASS",
+  "archive_sha256": "61c846a0f776364a66f11c1ef133768fdd8f5f4d2de25144c113a6baed205d5f",
+  "frozen_package_changed": false,
+  "runtime_init": "PASS",
+  "runtime_check": "PASS",
+  "runtime_start": "PASS",
+  "manual_bootstrap_repairs": 0,
+  "new_private_tls_and_launch_identity": "PASS",
+  "management_unauthenticated_grpc_status": 16,
+  "enrollment_two_repositories": "PASS",
+  "authenticated_checkout": "PASS",
+  "single_repository_read_only_scope": "PASS",
+  "refresh_dirty_readme_and_HEAD_preserved": "PASS",
+  "pending_refresh_token_revocation_http": 401,
+  "explicit_stop_token_before_http": 200,
+  "explicit_stop_token_after_http": 401,
+  "github_sibling_denial_http": 404,
+  "sandbox_sibling_api_git_denial_http": 403,
+  "push_route_denial_http": 403,
+  "policy_and_identity_drift_refusal": "PASS",
+  "host_and_sibling_filesystem_denial": "PASS",
+  "all_test_token_ledgers_empty": true,
+  "new_workers_stopped": true,
+  "new_gateway_listeners_absent": true,
+  "existing_inventory_and_selected_configuration_bytes_unchanged": true,
+  "inference_ledger_unchanged": true,
+  "new_model_api_calls": 0,
+  "published": false,
+  "findings": [
+    {
+      "id": "BOOTSTRAP-CA-STRICT-001",
+      "status": "OPEN",
+      "scope": "Python 3.14 default strict TLS verification compatibility",
+      "observed": "Generated CA rejected: CA cert does not include key usage extension",
+      "impact": "Packaged OpenShell and pinned-worker repository commands passed; stricter Python TLS clients cannot use this generated CA as tested",
+      "proposed_remediation": "Generate explicit CA key usage/basic constraints and explicit leaf constraints; verify strict clients in a separately versioned candidate. Do not weaken TLS verification."
+    }
+  ],
+  "authentication_note": "TLS handshake without client certificate was accepted; protected management RPC rejected unauthenticated request with gRPC 16. Authentication is enforced at the management API, not mandatory client-certificate handshake rejection.",
+  "limits": [
+    "macOS live run only",
+    "no model inference or Windows acceptance",
+    "no complete remote/cloud/provider isolation claim"
+  ]
+}

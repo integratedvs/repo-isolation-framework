@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+import datetime,json,os,pathlib,sys
+os.environ.pop('GH_TOKEN',None);os.environ.pop('GITHUB_TOKEN',None)
+try:
+ d=json.loads(pathlib.Path('/run/credentials/github.json').read_text())
+ if datetime.datetime.fromisoformat(d['expires_at'].replace('Z','+00:00'))>datetime.datetime.now(datetime.timezone.utc):os.environ['GH_TOKEN']=d['token']
+except (OSError,ValueError,KeyError):pass
+if len(sys.argv)<2:raise SystemExit('Specify a command')
+os.execvp(sys.argv[1],sys.argv[1:])

@@ -1,0 +1,19 @@
+{
+  "historical_version": "0.3.0-preview.3",
+  "note": "Retained prior local bootstrap checks, not the preview.4 strict TLS report",
+  "evidence": {
+    "fresh_offline_initialization": {
+      "exit": 0,
+      "output": "{\"status\": \"PREPARED\", \"backend_version\": \"0.1.11\", \"launch_signing_present\": true, \"tls_present\": true, \"runtime_started\": false, \"live_readiness\": \"UNVERIFIED\"}\n",
+      "error": ""
+    },
+    "offline_check": true,
+    "missing_signer_refused": true,
+    "config_drift_refused": true,
+    "existing_home_refused": true,
+    "launch_key_pair_matches": true,
+    "temporary_runtime_removed": true,
+    "gateway_started": false,
+    "network_or_api_calls": 0
+  }
+}

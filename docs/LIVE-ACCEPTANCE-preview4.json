@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "version": "0.3.0-preview.4",
+  "live_workflow": "PASS",
+  "strict_tls_actual_gateway": "PASS",
+  "enrollment_checkout_refresh_revocation_and_cross_repo_denials": "PASS",
+  "dirty_work_preserved": true,
+  "tokens_revoked": true,
+  "new_workers_stopped": true,
+  "old_environments_preserved": true,
+  "api_inference_spend": 0,
+  "publication_disposition": "SUPERSEDED_BY_PREVIEW5_DEPENDENCY_SECURITY_UPDATE",
+  "archive_sha256": "866972ebc58c69dc88d2c4d80d9540037b01ec13020245fc7726506a587178db"
+}

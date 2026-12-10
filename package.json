@@ -1,0 +1,31 @@
+{
+  "name": "repo-isolation-framework",
+  "version": "0.3.0-preview.5",
+  "private": true,
+  "description": "Trusted-host repository isolation and reviewed remote GitHub policy enforcement",
+  "license": "UNLICENSED",
+  "bin": {
+    "repo-isolation": "bin/repo-isolation.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "entry.py",
+    "verify_release.py",
+    "worker/",
+    "docs/",
+    "tests/",
+    "README.md",
+    "SECURITY.md",
+    "AI-SETUP.md",
+    "RELEASE-MANIFEST.json",
+    "START-HERE.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "python3 -I -B entry.py test"
+  }
+}

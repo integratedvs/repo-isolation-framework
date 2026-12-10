@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!.dockerignore
+!egress_proxy.py
+!git-credential-isolated
+!agent-session

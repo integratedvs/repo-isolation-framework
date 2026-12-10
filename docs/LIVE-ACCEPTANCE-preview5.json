@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-10",
+  "version": "0.3.0-preview.5",
+  "platform": "macOS host; isolated Linux workers",
+  "live_acceptance": "PASS",
+  "strict_tls_actual_gateway": {
+    "python_strict_tls": "PASS",
+    "tls_protocol": "TLSv1.3",
+    "wrong_hostname_refused": true,
+    "unauthenticated_management_grpc_status": 16,
+    "verification_disabled": false
+  },
+  "repositories_tested": 2,
+  "single_repository_read_only_scope": true,
+  "authenticated_checkout": "PASS",
+  "refresh_preserves_dirty_files_and_head": "PASS",
+  "github_sibling_denial": 404,
+  "worker_sibling_api_and_git_denial": 403,
+  "push_denial": 403,
+  "revoked_tokens_unauthorized": 401,
+  "stop_revokes_pending_tokens": true,
+  "policy_and_identity_drift_refused": true,
+  "existing_state_refused": true,
+  "workers_uid": 1000,
+  "host_home_and_sibling_workspace_inaccessible": true,
+  "new_workers_stopped": true,
+  "token_ledgers_empty": true,
+  "existing_environment_snapshot_unchanged": true,
+  "model_api_calls": 0,
+  "model_api_spend": 0,
+  "offline_tests_passed": 103,
+  "retained_failure": "Initial updated-client pool constructor TypeError prevented checkout; issued token revoked. Adapted explicit strict TLS pool factories; both real checkouts and refreshes then passed.",
+  "limitations": [
+    "Windows not live tested",
+    "No new AI inference tests; no model spending",
+    "No blanket cloud IAM or organization-owner isolation certification",
+    "No complete container image vulnerability assessment",
+    "OSV no-advisory result is point-in-time only"
+  ]
+}

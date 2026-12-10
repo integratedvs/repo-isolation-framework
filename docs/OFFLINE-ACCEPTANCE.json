@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "version": "0.3.0-preview.4",
+  "date": "2026-12-09",
+  "result": "PASS",
+  "test_count": 103,
+  "unit_network_and_subprocess_effects": "blocked",
+  "strict_tls_local_checks": 12,
+  "strict_tls_python_version": "3.14.4",
+  "strict_tls_openssl_version": "3.6.3",
+  "strict_tls_transports": "loopback only; external network calls zero",
+  "model_api_calls": 0,
+  "new_full_openshell_live_acceptance": "NOT_RUN",
+  "retained_live_version": "0.3.0-preview.3",
+  "repository_controller_source_identical": true,
+  "repository_worker_source_identical": true,
+  "existing_environments_modified": false,
+  "published": false,
+  "tested_source_sha256": {
+    "src/bootstrap.py": "e1e7bdba76a109136ec01b2dec5f9ef55298d1959a9224ea5c9af275f54dedfa",
+    "src/repositories.py": "e42de8f2e56940fb3ea924f5e367e461cf9745cf756fc7988693b57d069d5646",
+    "src/repository_worker.py": "e8630620552c65671a3ceb8f78cc71b9265d6aeac95c802ee96f6ef113205201",
+    "tests/test_bootstrap.py": "307392555adecb7add582bd0a7d8b86c9890959fffc4293fc8cd93d696a1696f",
+    "tests/strict_tls_acceptance.py": "a0077fdf7830d579cc9e7b0f34cea471b09d52821ac6bd7c66a9c9dc9db72521"
+  }
+}

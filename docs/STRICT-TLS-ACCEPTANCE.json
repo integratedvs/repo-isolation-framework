@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "version": "0.3.0-preview.4",
+  "checks": {
+    "preview3_missing_ca_key_usage_reproduced": "PASS",
+    "packaged_init_and_strict_preflight": "PASS",
+    "openssl_strict_server_chain": "PASS",
+    "openssl_strict_client_chain": "PASS",
+    "openssl_wrong_role_refused": "PASS",
+    "python_strict_mutual_tls": "PASS",
+    "openssl_strict_mutual_tls_handshake": "PASS",
+    "wrong_hostname_refused": {
+      "status": "PASS",
+      "error_class": "SSLCertVerificationError",
+      "reason": "CERTIFICATE_VERIFY_FAILED"
+    },
+    "untrusted_ca_refused": {
+      "status": "PASS",
+      "error_class": "SSLCertVerificationError",
+      "reason": "CERTIFICATE_VERIFY_FAILED"
+    },
+    "missing_client_certificate_refused": {
+      "status": "PASS",
+      "error_class": "SSLError",
+      "reason": "TLSV13_ALERT_CERTIFICATE_REQUIRED"
+    },
+    "server_certificate_as_client_refused": {
+      "status": "PASS",
+      "error_class": "SSLError",
+      "reason": "SSLV3_ALERT_UNSUPPORTED_CERTIFICATE"
+    },
+    "client_certificate_as_server_refused": {
+      "status": "PASS",
+      "error_class": "SSLCertVerificationError",
+      "reason": "CERTIFICATE_VERIFY_FAILED"
+    }
+  },
+  "python": "3.14.4",
+  "python_ssl": "OpenSSL 3.6.3 9 Jun 2026",
+  "model_api_calls": 0,
+  "external_network_calls": 0,
+  "gateway_started": false,
+  "openssl_version": "OpenSSL 3.6.3 9 Jun 2026 (Library: OpenSSL 3.6.3 9 Jun 2026)",
+  "strict_flags_enabled": true,
+  "verification_disabled": false,
+  "result": "PASS",
+  "bootstrap_source_sha256": "e1e7bdba76a109136ec01b2dec5f9ef55298d1959a9224ea5c9af275f54dedfa",
+  "temporary_keys_and_runtime_removed": true,
+  "local_test_servers_stopped": true
+}

@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "repositories": ["example/alpha", "example/beta"],
+  "required_checks": {"example/alpha": [], "example/beta": []},
+  "review_count": 1,
+  "require_code_owner_review": true
+}

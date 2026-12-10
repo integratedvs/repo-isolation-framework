@@ -1,0 +1,81 @@
+{
+  "files": {
+    "ACCEPTANCE.md": {
+      "sha256": "ddfac5e0a09ea5288a566813c52ae66b13ce8c47f29b0533e22552496355db30",
+      "size": 4123
+    },
+    "AI-SETUP-PROMPT.md": {
+      "sha256": "c3b2b7259e3dff5f8f62c95c3f1f989ab988bdafc255ca001618d828b0f98742",
+      "size": 3041
+    },
+    "MACOS.md": {
+      "sha256": "f81bc7afe08958b1db96e53b2c58e8d10c6e5cb1b244d056e70d772c1d7c0bf0",
+      "size": 3953
+    },
+    "README.md": {
+      "sha256": "b322843aa5ad538909915711a3b3e7446c4f5e1a012f9f8504e2b8e95399d902",
+      "size": 19510
+    },
+    "SECURITY.md": {
+      "sha256": "fe433c50472616ce7b5f0e5c610dc59740a7028f09f659bf358afd1949dd19b9",
+      "size": 6926
+    },
+    "VALIDATION.md": {
+      "sha256": "730bfdb6f4735a55859fb0508b21ebcf5a30b62436ad027ef82dede9f751bd7e",
+      "size": 2939
+    },
+    "WINDOWS.md": {
+      "sha256": "ec50cea90393b02e143e831a9ca5c975b1edf7596416bca705388ab732c795a0",
+      "size": 13958
+    },
+    "package_tool.py": {
+      "sha256": "60624808d5d6f9969e583c1408b020b4d2031999fead329f6b089e73a236775a",
+      "size": 3360
+    },
+    "repo_agent.py": {
+      "sha256": "bbdc3a50847ac2c4314fe17015def48ed501400c838a5ab9174ce2b137d6d6b6",
+      "size": 34228
+    },
+    "runtime/.dockerignore": {
+      "sha256": "ffbaef8fe3b8e508adb215d4080e9b291e1edf1e81547cab64e63b25aa8552ba",
+      "size": 87
+    },
+    "runtime/Dockerfile": {
+      "sha256": "e9d15b3d222b36f56395f32cfcb0fc2a09d79033089e044cd24bbb34c7432b68",
+      "size": 806
+    },
+    "runtime/agent-session": {
+      "sha256": "f8d358e338028bf37c110c3f0a4bf5818a0cd4dd2aeb6aec67681f793fabc9bb",
+      "size": 493
+    },
+    "runtime/egress_proxy.py": {
+      "sha256": "c8fbd84a05d0a2cace659feb26ba44f3281275e1dc65ed6c1fa107e8aac00768",
+      "size": 4401
+    },
+    "runtime/git-credential-isolated": {
+      "sha256": "922c1f3667c4ad83a91418f17c98672992806c5bf8af28198b5987fb2b3f0b1b",
+      "size": 730
+    },
+    "tests/run_offline.py": {
+      "sha256": "3ff9817ac315efbb438bea2ad678b4eb65c81933bd9d972c6970f103ed9c8d59",
+      "size": 843
+    },
+    "tests/test_package.py": {
+      "sha256": "d8109c81280086dc80c50574d14cfc72c722bec4575b1c82b90611b8d0cc4ed9",
+      "size": 1777
+    },
+    "tests/test_runtime_helpers.py": {
+      "sha256": "b1c9676a3173ff6335013f09fa345b62287a325461a2d3284676c6fd8631cf3f",
+      "size": 6493
+    },
+    "tests/test_tool.py": {
+      "sha256": "7e788cc9e0e24da8298525cd8241fd9fe9b17057f87ed3f145b1fa5f8ba5dd36",
+      "size": 23350
+    },
+    "verify_package.py": {
+      "sha256": "41afcc7c6d6c8d95983b8e4e577ca0816172eae6389ca7c0cb8222c130d2ab91",
+      "size": 1250
+    }
+  },
+  "format": 1
+}

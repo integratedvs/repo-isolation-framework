@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "date": "2026-12-09",
+  "version": "0.3.0-preview.2",
+  "result": "PASS",
+  "archive_sha256": "7d4ad96a3f9ece7091302b3235cd293fbf80d6f57813d48714dd511067848482",
+  "new_sandboxes": 2,
+  "enrollment": "PASS",
+  "authenticated_checkout": "PASS",
+  "scoped_refresh": "PASS",
+  "dirty_work_preserved": "PASS",
+  "pending_lease_refresh_revocation_http": 401,
+  "stop_command_revocation_http": 401,
+  "github_sibling_denial_http": 404,
+  "sandbox_sibling_api_git_denial_http": 403,
+  "push_route_denial_http": 403,
+  "effective_policy_drift_refusal": "PASS",
+  "sandbox_identity_drift_refusal": "PASS",
+  "existing_state_refusal": "PASS",
+  "host_and_sibling_filesystem_denials": "PASS",
+  "all_token_ledgers_empty": true,
+  "new_sandboxes_stopped": true,
+  "new_gateway_listeners_absent": {
+    "19453": true,
+    "19454": true
+  },
+  "existing_environment_inventory_and_selected_pilot_bytes_unchanged": true,
+  "budget_attempts": 5,
+  "budget_reserved_cents": 1000,
+  "model_api_calls": 0,
+  "published": false,
+  "initial_setup_failures": [
+    "macOS Unix socket path too long; new runtime moved to shorter private path",
+    "fresh gateway lacked launch JWT signing; dedicated key generated before successful enrollment"
+  ],
+  "limitations": [
+    "macOS live acceptance only; no live Windows acceptance",
+    "scope is read-only main Git operations, not complete remote/cloud/provider isolation",
+    "frozen package unchanged; bootstrap prerequisites corrected in fresh runtime only"
+  ]
+}
